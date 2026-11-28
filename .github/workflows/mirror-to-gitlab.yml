@@ -31,9 +31,12 @@ jobs:
         run: |
           MSG="$(git log -1 --pretty=%B)"
           echo "$MSG"
-          if printf '%s' "$MSG" | grep -q '\[skip mirror\]'; then
+          # Solo se ignoran los marcadores creados por ESTE workflow. Los
+          # commits `sync from GitHub` creados por GitLab CI sí se reenvían
+          # para dejar ambos repositorios con el mismo hash.
+          if printf '%s' "$MSG" | grep -qE 'chore: (mirror from GitHub|sync from GitLab) \[skip mirror\]'; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
-            echo "Commit de mirror: no se reenvía."
+            echo "Commit de mirror de GitHub: no se reenvía."
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
           fi
@@ -63,7 +66,7 @@ jobs:
               || { echo "Conflicto al fusionar GitLab -> GitHub" >&2; exit 1; }
           fi
 
-          if ! git log -1 --pretty=%B | grep -q '\[skip mirror\]'; then
+          if ! git log -1 --pretty=%B | grep -qE 'chore: (mirror from GitHub|sync from GitLab) \[skip mirror\]'; then
             git commit --allow-empty -m "chore: mirror from GitHub [skip mirror]"
           fi
 

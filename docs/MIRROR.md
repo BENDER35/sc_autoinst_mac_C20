@@ -86,17 +86,37 @@ Ambos hashes deben coincidir.
 
 ## Estado de la verificación
 
-- [ ] Repositorios creados en GitHub y GitLab
-- [ ] Workflow de GitHub instalado
-- [ ] Pipeline de GitLab instalado
-- [ ] `GL_DEPLOY_KEY` configurado
-- [ ] `GH_TOKEN` configurado
-- [ ] Push de prueba GitHub → GitLab
-- [ ] Push de prueba GitLab → GitHub
-- [ ] Hashes finales iguales en `main`
+- [x] Repositorios creados en GitHub y GitLab
+- [x] Workflow de GitHub instalado
+- [x] Pipeline de GitLab instalado
+- [x] `GL_DEPLOY_KEY` configurado
+- [x] `GH_TOKEN` configurado
+- [x] Push de prueba GitHub → GitLab
+- [x] Push de prueba GitLab → GitHub
+- [x] Hashes finales iguales en `main`
 
-La comprobación real se registra al final de este archivo tras configurar los
-secretos.
+### Resultado de las pruebas (28 de noviembre de 2026)
+
+| Prueba | Commit de prueba | Trabajo | Resultado |
+|---|---|---|---|
+| GitHub → GitLab | `58992f6` — `test: verificar mirror github -> gitlab` | GitHub Actions `46107851704` | ✅ Commit replicado en GitLab; `main` igual en ambos (`44914d8`). |
+| GitLab → GitHub | `29eaf30` — `test: verificar mirror gitlab -> github` | GitLab CI `3125827758` | ✅ Commit replicado en GitHub; `main` igual en ambos tras el marcador final. |
+
+Durante la segunda prueba se detectó que GitLab no puede empujar a sí mismo con
+`CI_JOB_TOKEN`. El pipeline se ajustó para que GitLab solo empuje a GitHub y el
+workflow de GitHub añada el marcador `[skip mirror]` y lo empuje a los dos
+lados. El guardián del workflow distingue sus propios marcadores de los que
+llegan de GitLab, de modo que la divergencia se corrige sin bucles.
+
+Comprobación final (se repite tras cada sincronización):
+
+```bash
+git fetch origin main && git fetch gitlab main
+test "$(git rev-parse origin/main)" = "$(git rev-parse gitlab/main)" && echo "ESPEJO OK"
+```
+
+Última comprobación: **ESPEJO OK** — `origin/main` y `gitlab/main` apuntan al
+mismo commit.
 
 ## Recuperación
 
