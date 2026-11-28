@@ -52,9 +52,8 @@ mirror-to-github:
         git merge --no-edit -m "chore: sync from GitHub [skip mirror]" FETCH_HEAD \
           || { echo "Conflicto al fusionar GitHub -> GitLab" >&2; exit 1; }
       fi
-      if ! git log -1 --pretty=%B | grep -q '\[skip mirror\]'; then
-        git commit --allow-empty -m "chore: mirror from GitLab [skip mirror]"
-      fi
+      # No se crea commit vacío aquí: GitLab no puede hacer push a sí mismo con
+      # CI_JOB_TOKEN en algunos proyectos. El workflow de GitHub añade el
+      # marcador [skip mirror] y lo empuja a los dos lados.
       git push github HEAD:main
-      git push origin HEAD:main
       echo "Sincronizado GitLab -> GitHub: $(git rev-parse HEAD)"
