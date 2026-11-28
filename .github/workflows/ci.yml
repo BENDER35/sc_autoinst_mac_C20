@@ -1,0 +1,38 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  catalog-and-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validar catálogo JSON
+        run: |
+          jq -e '.schemaVersion == 1 and (.apps | length > 0)' app-catalog.json
+          jq -e '([.apps[].id] | length) == ([.apps[].id] | unique | length)' app-catalog.json
+          jq -e 'all(.apps[]; has("id") and has("action") and has("sizeMB") and has("arch"))' app-catalog.json
+          echo "Aplicaciones: $(jq '.apps | length' app-catalog.json)"
+
+      - name: Comprobar documentación
+        run: |
+          for f in README.md LICENSE inventory-linux.json docs/GUIA-DIDACTICA-ES.md docs/GUIDE-EN.md docs/GUIDA-DIDACTICA-AST.md docs/MIRROR.md; do
+            test -s "$f" || { echo "Falta $f" >&2; exit 1; }
+          done
+
+      - name: Sintaxis y modo lista
+        run: |
+          bash -n autoinstall_macos.sh
+          ./autoinstall_macos.sh --list | head -5
+
+      - name: Verificar tokens contra Homebrew/PyPI (informativo)
+        continue-on-error: true
+        run: python3 tools/verify_catalog.py

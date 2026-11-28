@@ -1,0 +1,2205 @@
+{
+  "generatedAt": "2026-11-28T05:17:43+01:00",
+  "sourceSystem": {
+    "os": "Ubuntu 26.04.1 LTS",
+    "arch": "x86_64",
+    "host": "C50"
+  },
+  "counts": {
+    "aptManual": 521,
+    "snaps": 25,
+    "flatpaks": 54,
+    "desktopEntries": 248,
+    "brewLeaves": 14,
+    "pipx": 13
+  },
+  "aptManual": [
+    "7zip",
+    "abiword",
+    "adb",
+    "aircrack-ng",
+    "alien",
+    "amule",
+    "amule-emc",
+    "amule-utils-gui",
+    "anydesk",
+    "apt-transport-https",
+    "apt-utils",
+    "arch-test",
+    "aria2",
+    "arj",
+    "asciidoc",
+    "aspell-es",
+    "aspnetcore-runtime-dbg-10.0",
+    "autoconf",
+    "autofirma",
+    "automake",
+    "bash",
+    "bc",
+    "bchunk",
+    "bindgen",
+    "binfmt-support",
+    "bison",
+    "bleachbit",
+    "bmap-tools",
+    "brasero",
+    "brave-browser",
+    "bsd-mailx",
+    "bsdutils",
+    "btop",
+    "btrfs-progs",
+    "build-essential",
+    "bully",
+    "bzip2",
+    "ca-certificates",
+    "cage",
+    "calibre",
+    "ccd2iso",
+    "cdrdao",
+    "cgpt",
+    "cgroup-tools",
+    "chocolate-doom",
+    "cifs-utils",
+    "clang-19",
+    "cloudflare-warp",
+    "cmake",
+    "configuradorfnmt",
+    "containerd.io",
+    "coreutils",
+    "cpio",
+    "cpu-x",
+    "cubic",
+    "curl",
+    "dash",
+    "dbus",
+    "dctrl-tools",
+    "debhelper",
+    "debian-archive-keyring",
+    "debootstrap",
+    "debos",
+    "debsums",
+    "deemix-gui",
+    "default-jdk-headless",
+    "device-tree-compiler",
+    "devscripts",
+    "dialog",
+    "diffutils",
+    "discord",
+    "dkms",
+    "docker-buildx-plugin",
+    "docker-ce",
+    "docker-ce-cli",
+    "docker-ce-rootless-extras",
+    "docker-compose-plugin",
+    "docker-desktop",
+    "doomseeker",
+    "doomseeker-chocolatedoom",
+    "doomseeker-turok2ex",
+    "doomseeker-zandronum",
+    "dosbox",
+    "dosfstools",
+    "dotnet-runtime-dbg-10.0",
+    "dotnet-sdk-10.0",
+    "dotnet-sdk-dbg-10.0",
+    "dpkg-dev",
+    "droidcam-client",
+    "dwarves",
+    "e2fsprogs",
+    "eatmydata",
+    "ecwolf",
+    "efibootmgr",
+    "element-desktop",
+    "elinks",
+    "equivs",
+    "espeak-ng",
+    "extrepo",
+    "fail2ban",
+    "fakeroot",
+    "fastfetch",
+    "fdisk",
+    "ffmpeg",
+    "filezilla",
+    "findutils",
+    "flashrom",
+    "flatpak",
+    "flex",
+    "fonts-crosextra-carlito",
+    "fonts-freefont-ttf",
+    "fonts-ipafont-gothic",
+    "fonts-liberation",
+    "fonts-noto-color-emoji",
+    "fonts-tlwg-loma-otf",
+    "fonts-unifont",
+    "fonts-wqy-zenhei",
+    "g++",
+    "g++-multilib",
+    "gawk",
+    "gcc",
+    "gcc-arm-none-eabi",
+    "gcc-multilib",
+    "gh",
+    "gimp-help-es",
+    "git",
+    "glab",
+    "gmp-ecm",
+    "gnat",
+    "gnome-boxes",
+    "gnumeric",
+    "gnumeric-plugins-extra",
+    "gnupg",
+    "golang-1.26",
+    "golang-go",
+    "google-chrome-stable",
+    "google-earth-pro-stable",
+    "gparted",
+    "grep",
+    "grim",
+    "grml-debootstrap",
+    "grub-common",
+    "grub-efi-amd64",
+    "grub-efi-amd64-bin",
+    "grub-efi-amd64-signed",
+    "grub-pc-bin",
+    "gscan2pdf",
+    "gzdoom",
+    "hardinfo",
+    "hostname",
+    "htop",
+    "httrack",
+    "hunspell-es",
+    "hw-probe",
+    "hyphen-es",
+    "init",
+    "inotify-hookable",
+    "inotify-info",
+    "inotify-tools",
+    "intltool",
+    "isolinux",
+    "java-common",
+    "joy2key",
+    "jq",
+    "k3b",
+    "kali-archive-keyring",
+    "kazam",
+    "kdeconnect",
+    "keepassxc",
+    "kmod",
+    "kpartx",
+    "labwc",
+    "language-pack-es",
+    "language-pack-gnome-es",
+    "lhasa",
+    "libasound2-data",
+    "libasound2-dev",
+    "libasound2-dev:i386",
+    "libasound2-doc",
+    "libasound2-plugin-bluez",
+    "libasound2-plugin-equal",
+    "libasound2-plugin-smixer",
+    "libasound2-plugin-smixer:i386",
+    "libasound2-plugins",
+    "libasound2-plugins:i386",
+    "libasound2t64",
+    "libasound2t64:i386",
+    "libatk-bridge2.0-0t64",
+    "libatk1.0-0t64",
+    "libatspi2.0-0t64",
+    "libaudit-dev",
+    "libavcodec-dev",
+    "libavdevice-dev",
+    "libavformat-dev",
+    "libavutil-dev",
+    "libayatana-appindicator-glib2",
+    "libc6",
+    "libc6:i386",
+    "libcairo2",
+    "libcaja-extension-dev",
+    "libcap-dev",
+    "libcups2t64",
+    "libdbus-1-3",
+    "libdebuginfod-dev",
+    "libdrm2",
+    "libdw-dev",
+    "libegl1",
+    "libegl1:i386",
+    "libelf-dev",
+    "libfontconfig1",
+    "libfreetype6",
+    "libgbm1",
+    "libgbm1:i386",
+    "libgl1",
+    "libgl1-mesa-dri",
+    "libgl1-mesa-dri:i386",
+    "libgl1:i386",
+    "libglib2.0-0t64",
+    "libglu1-mesa-dev",
+    "libgnutls28-dev",
+    "libgtk-3-dev",
+    "libgtk-layer-shell0",
+    "libiberty-dev",
+    "libjson-glib-dev",
+    "liblzma-dev",
+    "libmagic-dev",
+    "libncurses-dev",
+    "libnettle8t64",
+    "libnettle8t64:i386",
+    "libnewt-dev",
+    "libnspr4",
+    "libnss3",
+    "libnuma-dev",
+    "libopenal-dev",
+    "libpango-1.0-0",
+    "libpcap-dev",
+    "libpci-dev",
+    "libpkcs11-fnmtdnie",
+    "libpython3-dev",
+    "libreoffice-help-es",
+    "libreoffice-l10n-es",
+    "librewolf",
+    "libsdl2-2.0-0",
+    "libsdl2-2.0-0:i386",
+    "libsdl2-dev:i386",
+    "libsdl3-0",
+    "libsdl3-dev",
+    "libspa-0.2-libcamera",
+    "libssl-dev",
+    "libstdc++-13-dev",
+    "libstdc++-15-dev",
+    "libswresample-dev",
+    "libtool",
+    "libtraceevent-dev",
+    "libtracefs-dev",
+    "libudev-dev",
+    "libudev1:i386",
+    "libunwind-dev",
+    "libusb-1.0-0",
+    "libusb-1.0-0-dev",
+    "libv4l-dev",
+    "libvdpau-va-gl1",
+    "libvlccore9",
+    "libwxgtk3.2-dev",
+    "libx11-6",
+    "libx11-6:i386",
+    "libxcb1",
+    "libxcomposite1",
+    "libxcursor1:i386",
+    "libxdamage1",
+    "libxext6",
+    "libxext6:i386",
+    "libxfixes3",
+    "libxfixes3:i386",
+    "libxi6:i386",
+    "libxkbcommon0",
+    "libxrandr2",
+    "libxrandr2:i386",
+    "libxrender1:i386",
+    "linux-generic",
+    "linux-headers-7.0.0-15-generic",
+    "live-build",
+    "lm-sensors",
+    "lsb-release",
+    "lsof",
+    "lynx",
+    "lzma",
+    "lzop",
+    "m4",
+    "make",
+    "makedumpfile",
+    "mate-common",
+    "mate-submodules-source",
+    "mednaffe",
+    "memtest86+",
+    "meson",
+    "microsoft-edge-stable",
+    "midori",
+    "mingw-w64",
+    "mkusb",
+    "mmdebstrap",
+    "molotov",
+    "mono-devel",
+    "mono-libraries",
+    "mono-libraries-debug",
+    "mono-runtime",
+    "monodoc-hexbox-manual",
+    "monodoc-opentk-manual",
+    "monopd",
+    "mtools",
+    "mupen64plus-qt",
+    "mythes-es",
+    "nala",
+    "ncdu",
+    "ncurses-base",
+    "ncurses-bin",
+    "ninja-build",
+    "nsis",
+    "nsis-common",
+    "nsis-doc",
+    "nsis-pluginapi",
+    "obs-studio",
+    "open-video-downloader",
+    "openarena",
+    "openssh-server",
+    "openssl",
+    "opera-stable",
+    "packages-microsoft-prod",
+    "packer",
+    "packettracer",
+    "pacstall",
+    "pahole",
+    "parted",
+    "patch",
+    "pdftk-java",
+    "perl",
+    "pipewire-alsa:i386",
+    "pipewire-audio-client-libraries",
+    "pipewire-module-xrdp",
+    "pipx",
+    "pixz",
+    "pkg-config",
+    "pkgconf",
+    "pokemmo-installer",
+    "powershell",
+    "pulseaudio-utils:i386",
+    "python-is-python3",
+    "python3",
+    "python3-apt",
+    "python3-dev",
+    "python3-distupgrade",
+    "python3-docutils",
+    "python3-pip",
+    "python3-psutil",
+    "python3-setuptools",
+    "python3-simple-cdd",
+    "python3-virtualenv",
+    "qemu-system",
+    "qemu-system-arm",
+    "qemu-system-common",
+    "qemu-system-data",
+    "qemu-system-gui",
+    "qemu-system-mips",
+    "qemu-system-misc",
+    "qemu-system-modules-opengl",
+    "qemu-system-modules-spice",
+    "qemu-system-ppc",
+    "qemu-system-riscv",
+    "qemu-system-s390x",
+    "qemu-system-sparc",
+    "qemu-system-x86",
+    "qemu-system-x86-xen",
+    "qemu-system-xen",
+    "qemu-user",
+    "qemu-user-binfmt",
+    "qemu-utils",
+    "quickemu",
+    "rar",
+    "realvnc-vnc-server",
+    "realvnc-vnc-viewer",
+    "reaver",
+    "reprepro",
+    "ripgrep",
+    "rsync",
+    "rust-src",
+    "rustc",
+    "rustdesk",
+    "rustfmt",
+    "samba",
+    "seahorse",
+    "sharutils",
+    "shellcheck",
+    "shim-signed",
+    "signal-desktop",
+    "simple-cdd",
+    "slurp",
+    "smbclient",
+    "snapd",
+    "software-properties-common",
+    "spdx-licenses",
+    "speedtest-cli",
+    "spotiflyer",
+    "spotify-client",
+    "squashfs-tools",
+    "steam-launcher",
+    "steam-libs",
+    "steam-libs-amd64",
+    "steam-libs-i386:i386",
+    "swapspace",
+    "swaybg",
+    "swayidle",
+    "swaylock",
+    "sweeper",
+    "swig",
+    "synaptic",
+    "syslinux",
+    "syslinux-common",
+    "systemd-container",
+    "systemd-resolved",
+    "tar",
+    "tasksel",
+    "teamviewer",
+    "tesseract-ocr-spa",
+    "texlive-fonts-extra",
+    "texlive-latex-extra",
+    "texlive-luatex",
+    "texlive-xetex",
+    "timeshift",
+    "timidity",
+    "timidity-daemon",
+    "timidity-el",
+    "timidity-interfaces-extra",
+    "topgrade",
+    "torbrowser-launcher",
+    "ttf-mscorefonts-installer",
+    "typecatcher",
+    "u-boot-tools",
+    "ubuntu-keyring",
+    "ubuntu-minimal",
+    "ubuntu-release-upgrader-core",
+    "ubuntu-release-upgrader-gtk",
+    "ubuntu-restricted-addons",
+    "ubuntu-restricted-extras",
+    "ubuntu-standard",
+    "uidmap",
+    "unar",
+    "unrar",
+    "unrar-free",
+    "unzip",
+    "util-linux",
+    "uuid-dev",
+    "uuid-runtime",
+    "vagrant",
+    "variety",
+    "vboot-kernel-utils",
+    "vboot-utils",
+    "virt-manager",
+    "virtualbox",
+    "virtualbox-ext-pack",
+    "virtualbox-guest-additions-iso",
+    "vlc",
+    "vlc-bin",
+    "vlc-data",
+    "vlc-l10n",
+    "vlc-plugin-access-extra",
+    "vlc-plugin-base",
+    "vlc-plugin-bittorrent",
+    "vlc-plugin-fluidsynth",
+    "vlc-plugin-jack",
+    "vlc-plugin-notify",
+    "vlc-plugin-pipewire",
+    "vlc-plugin-qt",
+    "vlc-plugin-samba",
+    "vlc-plugin-skins2",
+    "vlc-plugin-svg",
+    "vlc-plugin-video-output",
+    "vlc-plugin-video-splitter",
+    "vlc-plugin-visualization",
+    "w3m",
+    "warp-terminal",
+    "waydroid",
+    "webhttrack",
+    "weylus",
+    "wget",
+    "wifite",
+    "winbind",
+    "windows95",
+    "windscribe",
+    "wine-binfmt",
+    "winehq-devel",
+    "winetricks",
+    "wireshark",
+    "wl-clipboard",
+    "wlr-randr",
+    "wpasupplicant",
+    "wsdd",
+    "wspanish",
+    "wtmpdb",
+    "xdg-desktop-portal-wlr",
+    "xfce-polkit",
+    "xfonts-100dpi",
+    "xfonts-75dpi",
+    "xfonts-base",
+    "xfonts-cyrillic",
+    "xfonts-scalable",
+    "xmlto",
+    "xpdf",
+    "xrdp",
+    "xubuntu-desktop",
+    "xubuntu-desktop-minimal",
+    "xvfb",
+    "xwayland",
+    "xz-utils",
+    "yelp-tools",
+    "z-library",
+    "zandronum",
+    "zerofree",
+    "zlib1g-dev",
+    "zoom",
+    "zstd",
+    "zsync"
+  ],
+  "snaps": [
+    {
+      "name": "bare",
+      "version": "1.0",
+      "revision": "5",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "canonical-livepatch",
+      "version": "v11.1.0",
+      "revision": "418",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "core",
+      "version": "16-2.61.4-20260225",
+      "revision": "17292",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "core22",
+      "version": "20261022",
+      "revision": "3129",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "core24",
+      "version": "20261022",
+      "revision": "2307",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "core26",
+      "version": "20261023",
+      "revision": "750",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "distrobuilder",
+      "version": "3.1",
+      "revision": "2114",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "ffmpeg-2404",
+      "version": "7.1.5",
+      "revision": "161",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "firefox",
+      "version": "161.0-1",
+      "revision": "9269",
+      "publisher": "latest/stable/…"
+    },
+    {
+      "name": "firmware-updater",
+      "version": "0+git.d094365",
+      "revision": "289",
+      "publisher": "1/stable/…"
+    },
+    {
+      "name": "gnome-42-2204",
+      "version": "0+git.4982e7b-sdk0+git.69b626a",
+      "revision": "263",
+      "publisher": "latest/stable/…"
+    },
+    {
+      "name": "gnome-46-2404",
+      "version": "0+git.b31ceab-sdk0+git.ef6f7e9",
+      "revision": "184",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "gnome-core26",
+      "version": "0+git.d122561-sdk0+git.516b2a0",
+      "revision": "35",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "gtk-common-themes",
+      "version": "0.1-81-g442e511",
+      "revision": "1535",
+      "publisher": "latest/stable/…"
+    },
+    {
+      "name": "kf6-core24",
+      "version": "6.11.2-6.31.0-6.7.5-26.08.2",
+      "revision": "69",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "lxqt-support-core24",
+      "version": "2026-11-27",
+      "revision": "21",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "mesa-2404",
+      "version": "25.2.8-snap288",
+      "revision": "1839",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "mesa-2604",
+      "version": "26.0.3-snap278",
+      "revision": "123",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "mirrorselect",
+      "version": "v1.0.2",
+      "revision": "6",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "ncspot",
+      "version": "1.5.1",
+      "revision": "298",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "snap-store",
+      "version": "0+git.319ac514",
+      "revision": "1509",
+      "publisher": "2/stable/…"
+    },
+    {
+      "name": "snapd",
+      "version": "2.78",
+      "revision": "28332",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "snapd-desktop-integration",
+      "version": "0.9",
+      "revision": "403",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "telegram-desktop",
+      "version": "7.4.7",
+      "revision": "7196",
+      "publisher": "latest/stable"
+    },
+    {
+      "name": "thunderbird",
+      "version": "153.8.0esr-1",
+      "revision": "1345",
+      "publisher": "esr/stable"
+    }
+  ],
+  "flatpaks": [
+    {
+      "id": "com.dosbox_x.DOSBox-X",
+      "name": "DOSBox-X",
+      "version": "2026.10.01",
+      "origin": "flathub"
+    },
+    {
+      "id": "com.github.Matoking.protontricks",
+      "name": "Protontricks",
+      "version": "1.15.1",
+      "origin": "flathub"
+    },
+    {
+      "id": "com.github.PintaProject.Pinta",
+      "name": "Pinta",
+      "version": "3.1.2",
+      "origin": "flathub"
+    },
+    {
+      "id": "com.github.tchx84.Flatseal",
+      "name": "Flatseal",
+      "version": "2.4.1",
+      "origin": "flathub"
+    },
+    {
+      "id": "com.github.vkohaupt.vokoscreenNG",
+      "name": "vokoscreenNG",
+      "version": "4.11.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "com.heroicgameslauncher.hgl",
+      "name": "Heroic",
+      "version": "v2.22.4",
+      "origin": "flathub"
+    },
+    {
+      "id": "com.rafaelmardojai.Blanket",
+      "name": "Blanket",
+      "version": "0.8.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "com.stremio.Stremio",
+      "name": "Stremio",
+      "version": "1.3.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "com.usebottles.bottles",
+      "name": "Botellas",
+      "version": "67.7",
+      "origin": "flathub"
+    },
+    {
+      "id": "eu.scarpetta.PDFMixTool",
+      "name": "PDF Mix Tool",
+      "version": "1.2.1",
+      "origin": "flathub"
+    },
+    {
+      "id": "im.pidgin.Pidgin",
+      "name": "Pidgin",
+      "version": "2.14.14",
+      "origin": "flathub"
+    },
+    {
+      "id": "info.urbanterror.UrbanTerror",
+      "name": "Urban Terror",
+      "version": "4.3.4",
+      "origin": "flathub"
+    },
+    {
+      "id": "io.github.Faugus.faugus-launcher",
+      "name": "Faugus",
+      "version": "2.5.9",
+      "origin": "flathub"
+    },
+    {
+      "id": "io.github.aandrew_me.ytdn",
+      "name": "ytDownloader",
+      "version": "4.2.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "io.github.debasish_patra_1987.linuxthemestore",
+      "name": "Linux Theme Store",
+      "version": "1.1.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "io.github.fastrizwaan.WineCharm",
+      "name": "WineCharm",
+      "version": "1.4",
+      "origin": "flathub"
+    },
+    {
+      "id": "io.github.fastrizwaan.WineZGUI",
+      "name": "WineZGUI",
+      "version": "0.99.16",
+      "origin": "flathub"
+    },
+    {
+      "id": "io.github.flattool.Warehouse",
+      "name": "Warehouse",
+      "version": "2.2.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "io.github.giantpinkrobots.flatsweep",
+      "name": "Flatsweep",
+      "version": "v2025.10.7",
+      "origin": "flathub"
+    },
+    {
+      "id": "io.github.intoolswetrust.JSignPdf",
+      "name": "JSignPdf",
+      "version": "2.3.0",
+      "origin": "jsignpdf-origin"
+    },
+    {
+      "id": "io.github.lavenderdotpet.LibreQuake",
+      "name": "LibreQuake",
+      "version": "v0.09-beta",
+      "origin": "flathub"
+    },
+    {
+      "id": "io.github.vikdevelop.SaveDesktop",
+      "name": "Save Desktop",
+      "version": "4.1",
+      "origin": "flathub"
+    },
+    {
+      "id": "io.gitlab.adhami3310.Impression",
+      "name": "Impresión",
+      "version": "3.8.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "me.sanchezrodriguez.passes",
+      "name": "Pases",
+      "version": "0.12",
+      "origin": "flathub"
+    },
+    {
+      "id": "net._86box._86Box",
+      "name": "86Box",
+      "version": "6.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "net.cubers.assault.AssaultCube",
+      "name": "AssaultCube",
+      "version": "1.3.0.2",
+      "origin": "flathub"
+    },
+    {
+      "id": "net.davidotek.pupgui2",
+      "name": "ProtonUp-Qt",
+      "version": "2.16.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "net.lutris.Lutris",
+      "name": "Lutris",
+      "version": "0.5.23",
+      "origin": "flathub"
+    },
+    {
+      "id": "net.waterfox.waterfox",
+      "name": "Waterfox",
+      "version": "6.7.9",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.DolphinEmu.dolphin-emu",
+      "name": "Dolphin Emulator",
+      "version": "2609b",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.alienarena.alienarena",
+      "name": "Alien Arena",
+      "version": "7.72.4",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.audacityteam.Audacity",
+      "name": "Audacity",
+      "version": "3.7.8",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.fedoraproject.MediaWriter",
+      "name": "Fedora Media Writer",
+      "version": "5.3.2",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.freeciv.qt",
+      "name": "Freeciv Qt client",
+      "version": "3.2.7",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.gnome.Epiphany",
+      "name": "Web",
+      "version": "51.3",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.gnome.NetworkDisplays",
+      "name": "Pantallas en red de GNOME",
+      "version": "0.99.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.gnome.Snapshot",
+      "name": "Cámara",
+      "version": "51.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.gnome.Weather",
+      "name": "Meteorología",
+      "version": "50.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.jdownloader.JDownloader",
+      "name": "JDownloader",
+      "version": "2.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.kde.kclock",
+      "name": "Reloj",
+      "version": "26.08.3",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.kde.kdenlive",
+      "name": "Kdenlive",
+      "version": "26.08.3",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.kde.ktorrent",
+      "name": "KTorrent",
+      "version": "26.08.3",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.kde.okular",
+      "name": "Okular",
+      "version": "26.08.3",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.libretro.RetroArch",
+      "name": "RetroArch",
+      "version": "1.22.2",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.nickvision.tubeconverter",
+      "name": "Parabolic",
+      "version": "2026.5.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.openshot.OpenShot",
+      "name": "OpenShot Video Editor",
+      "version": "3.5.1",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.ppsspp.PPSSPP",
+      "name": "PPSSPP",
+      "version": "1.20.4",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.shotcut.Shotcut",
+      "name": "Shotcut",
+      "version": "26.11.15",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.upscayl.Upscayl",
+      "name": "Upscayl",
+      "version": "2.15.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.xonotic.Xonotic",
+      "name": "Xonotic",
+      "version": "0.8.6",
+      "origin": "flathub"
+    },
+    {
+      "id": "org.yamagi.YamagiQ2",
+      "name": "Yamagi Quake II",
+      "version": "8.5.1",
+      "origin": "flathub"
+    },
+    {
+      "id": "rs.ruffle.Ruffle",
+      "name": "Ruffle",
+      "version": "0.8.0",
+      "origin": "flathub"
+    },
+    {
+      "id": "su.xash.Engine.Compat.i386",
+      "name": "i386",
+      "version": "",
+      "origin": "i386-origin"
+    },
+    {
+      "id": "tv.kodi.Kodi",
+      "name": "Kodi",
+      "version": "21.3-Omega",
+      "origin": "flathub"
+    }
+  ],
+  "desktopEntries": [
+    {
+      "file": "vmware-netcfg.desktop",
+      "name": "Virtual Network Editor"
+    },
+    {
+      "file": "xfce-session-settings.desktop",
+      "name": "Session and Startup"
+    },
+    {
+      "file": "xfce-ui-settings.desktop",
+      "name": "Appearance"
+    },
+    {
+      "file": "variety.desktop",
+      "name": "Variety"
+    },
+    {
+      "file": "rustdesk-link.desktop",
+      "name": "RustDesk"
+    },
+    {
+      "file": "org.torproject.torbrowser-launcher.settings.desktop",
+      "name": "Tor Browser Launcher Settings"
+    },
+    {
+      "file": "io.github.thetumultuousunicornofdarkness.cpu-x.desktop",
+      "name": "CPU-X"
+    },
+    {
+      "file": "blueman-manager.desktop",
+      "name": "Bluetooth Manager"
+    },
+    {
+      "file": "afirma.desktop",
+      "name": "Autofirma"
+    },
+    {
+      "file": "org.gnome.baobab.desktop",
+      "name": "Disk Usage Analyzer"
+    },
+    {
+      "file": "realvnc-vncserverui-virtual.desktop",
+      "name": "VNC Server"
+    },
+    {
+      "file": "xfce-keyboard-settings.desktop",
+      "name": "Keyboard"
+    },
+    {
+      "file": "qemu.desktop",
+      "name": "QEMU"
+    },
+    {
+      "file": "typecatcher.desktop",
+      "name": "TypeCatcher"
+    },
+    {
+      "file": "google-maps-geo-handler.desktop",
+      "name": "Google Maps"
+    },
+    {
+      "file": "org.pulseaudio.pavucontrol.desktop",
+      "name": "Volume Control"
+    },
+    {
+      "file": "panel-preferences.desktop",
+      "name": "Panel"
+    },
+    {
+      "file": "mkusb-plug.desktop",
+      "name": "mkusb-plug"
+    },
+    {
+      "file": "wine.desktop",
+      "name": "Wine Windows Program Loader"
+    },
+    {
+      "file": "com.teamviewer.TeamViewer.desktop",
+      "name": "TeamViewer"
+    },
+    {
+      "file": "org.xfce.ristretto.desktop",
+      "name": "Ristretto Image Viewer"
+    },
+    {
+      "file": "brave-browser.desktop",
+      "name": "Brave Web Browser"
+    },
+    {
+      "file": "Waydroid.desktop",
+      "name": "Waydroid"
+    },
+    {
+      "file": "org.kde.kdeconnect.handler.desktop",
+      "name": "KDE Connect"
+    },
+    {
+      "file": "xfce4-session-logout.desktop",
+      "name": "Log Out"
+    },
+    {
+      "file": "org.freedesktop.IBus.Panel.Emojier.desktop",
+      "name": "Emoji Choice"
+    },
+    {
+      "file": "org.chocolate_doom.Hexen.desktop",
+      "name": "Chocolate Hexen"
+    },
+    {
+      "file": "menulibre.desktop",
+      "name": "Menu Editor"
+    },
+    {
+      "file": "org.chocolate_doom.Doom.desktop",
+      "name": "Chocolate Doom"
+    },
+    {
+      "file": "waydroid.app.install.desktop",
+      "name": "Install in Waydroid"
+    },
+    {
+      "file": "windows95.desktop",
+      "name": "windows95"
+    },
+    {
+      "file": "info.desktop",
+      "name": "TeXInfo"
+    },
+    {
+      "file": "lstopo.desktop",
+      "name": "Hardware Locality lstopo"
+    },
+    {
+      "file": "launch.fnmtdnie.desktop",
+      "name": "fnmtdnie (2.0.1) PKCS#11 module registry"
+    },
+    {
+      "file": "zandronum.desktop",
+      "name": "Zandronum"
+    },
+    {
+      "file": "xfce4-taskmanager.desktop",
+      "name": "Task Manager"
+    },
+    {
+      "file": "gimp.desktop",
+      "name": "GNU Image Manipulation Program"
+    },
+    {
+      "file": "discord.desktop",
+      "name": "Discord"
+    },
+    {
+      "file": "xfce4-clipman-settings.desktop",
+      "name": "Clipboard Manager Settings"
+    },
+    {
+      "file": "org.keepassxc.KeePassXC.desktop",
+      "name": "KeePassXC"
+    },
+    {
+      "file": "org.xfce.mousepad.desktop",
+      "name": "Mousepad"
+    },
+    {
+      "file": "Zoom.desktop",
+      "name": "Zoom Workplace"
+    },
+    {
+      "file": "onboard-settings.desktop",
+      "name": "Onboard Settings"
+    },
+    {
+      "file": "io.snapcraft.SessionAgent.desktop",
+      "name": "Snapd User Session Agent"
+    },
+    {
+      "file": "realvnc-vnclicensewiz.desktop",
+      "name": "VNC Server - Licensing"
+    },
+    {
+      "file": "nm-applet.desktop",
+      "name": "NetworkManager Applet"
+    },
+    {
+      "file": "snap-handle-link.desktop",
+      "name": "Handler for snap:// URIs"
+    },
+    {
+      "file": "vlc.desktop",
+      "name": "VLC media player"
+    },
+    {
+      "file": "xfce4-settings-editor.desktop",
+      "name": "Settings Editor"
+    },
+    {
+      "file": "org.gnome.font-viewer.desktop",
+      "name": "Fonts"
+    },
+    {
+      "file": "gzdoom.desktop",
+      "name": "GZDoom"
+    },
+    {
+      "file": "xfce-display-settings.desktop",
+      "name": "Display"
+    },
+    {
+      "file": "mednafen.desktop",
+      "name": "Mednafen"
+    },
+    {
+      "file": "Z-Library.desktop",
+      "name": "Z-Library"
+    },
+    {
+      "file": "xfce4-file-manager.desktop",
+      "name": "File Manager"
+    },
+    {
+      "file": "org.kde.kiod6.desktop",
+      "name": "KIO"
+    },
+    {
+      "file": "org.freedesktop.Xwayland.desktop",
+      "name": "Xwayland"
+    },
+    {
+      "file": "user-dirs-update-gtk.desktop",
+      "name": "User folders update"
+    },
+    {
+      "file": "synaptic.desktop",
+      "name": "Synaptic Package Manager"
+    },
+    {
+      "file": "im-config.desktop",
+      "name": "Input Method"
+    },
+    {
+      "file": "WebHTTrack.desktop",
+      "name": "WebHTTrack Website Copier"
+    },
+    {
+      "file": "com.dev47apps.droidcam.desktop",
+      "name": "DroidCam Client (OBS)"
+    },
+    {
+      "file": "lightdm-gtk-greeter-settings.desktop",
+      "name": "LightDM GTK Greeter settings"
+    },
+    {
+      "file": "brasero.desktop",
+      "name": "Brasero"
+    },
+    {
+      "file": "opera.desktop",
+      "name": "Opera"
+    },
+    {
+      "file": "xfce4-appfinder.desktop",
+      "name": "Application Finder"
+    },
+    {
+      "file": "org.bleachbit.BleachBit.desktop",
+      "name": "BleachBit"
+    },
+    {
+      "file": "xfce4-color-settings.desktop",
+      "name": "Color Profiles"
+    },
+    {
+      "file": "cubic.desktop",
+      "name": "Cubic"
+    },
+    {
+      "file": "btop.desktop",
+      "name": "btop++"
+    },
+    {
+      "file": "time.desktop",
+      "name": "Time and Date"
+    },
+    {
+      "file": "org.ecwolf.ECWolf.desktop",
+      "name": "ECWolf"
+    },
+    {
+      "file": "realvnc-vncviewer.desktop",
+      "name": "VNC Viewer"
+    },
+    {
+      "file": "microsoft-edge.desktop",
+      "name": "Microsoft Edge"
+    },
+    {
+      "file": "org.freedesktop.IBus.Setup.desktop",
+      "name": "IBus Preferences"
+    },
+    {
+      "file": "libreoffice-draw.desktop",
+      "name": "LibreOffice Draw"
+    },
+    {
+      "file": "realvnc-vncserverui-service.desktop",
+      "name": "VNC Server"
+    },
+    {
+      "file": "transmission-gtk.desktop",
+      "name": "Transmission"
+    },
+    {
+      "file": "mupen64plus.desktop",
+      "name": "Mupen64Plus"
+    },
+    {
+      "file": "openstreetmap-geo-handler.desktop",
+      "name": "OpenStreetMap"
+    },
+    {
+      "file": "xfce-settings-manager.desktop",
+      "name": "Settings Manager"
+    },
+    {
+      "file": "gnome-disk-image-mounter.desktop",
+      "name": "Disk Image Mounter"
+    },
+    {
+      "file": "org.xfce.Parole.desktop",
+      "name": "Parole Media Player"
+    },
+    {
+      "file": "bleachbit-root.desktop",
+      "name": "BleachBit (as root)"
+    },
+    {
+      "file": "update-manager.desktop",
+      "name": "Software Updater"
+    },
+    {
+      "file": "com.brave.Browser.desktop",
+      "name": "Brave Web Browser"
+    },
+    {
+      "file": "virt-manager.desktop",
+      "name": "Virtual Machine Manager"
+    },
+    {
+      "file": "org.chocolate_doom.Heretic.desktop",
+      "name": "Chocolate Heretic"
+    },
+    {
+      "file": "virtualbox.desktop",
+      "name": "VirtualBox"
+    },
+    {
+      "file": "org.gnome.Yelp.desktop",
+      "name": "Help"
+    },
+    {
+      "file": "calibre-ebook-edit.desktop",
+      "name": "E-book editor"
+    },
+    {
+      "file": "software-properties-gtk.desktop",
+      "name": "Software & Updates"
+    },
+    {
+      "file": "vmware-workstation.desktop",
+      "name": "VMware Workstation"
+    },
+    {
+      "file": "steam.desktop",
+      "name": "Steam"
+    },
+    {
+      "file": "com.cloudflare.warp.desktop",
+      "name": "Cloudflare One Client"
+    },
+    {
+      "file": "org.gnome.Rhythmbox3.device.desktop",
+      "name": "Rhythmbox"
+    },
+    {
+      "file": "io.github.freedoom.Phase2.desktop",
+      "name": "Freedoom 2"
+    },
+    {
+      "file": "org.gnome.Boxes.desktop",
+      "name": "Boxes"
+    },
+    {
+      "file": "wxcas.desktop",
+      "name": "wxCas"
+    },
+    {
+      "file": "net.sourceforge.gscan2pdf.desktop",
+      "name": "gscan2pdf"
+    },
+    {
+      "file": "librewolf.desktop",
+      "name": "LibreWolf"
+    },
+    {
+      "file": "blueman-adapters.desktop",
+      "name": "Bluetooth Adapters"
+    },
+    {
+      "file": "windscribe.desktop",
+      "name": "Windscribe"
+    },
+    {
+      "file": "thunar-bulk-rename.desktop",
+      "name": "Bulk Rename"
+    },
+    {
+      "file": "xfce-backdrop-settings.desktop",
+      "name": "Desktop"
+    },
+    {
+      "file": "xfce4-terminal-settings.desktop",
+      "name": "Xfce Terminal Settings"
+    },
+    {
+      "file": "gamypad.desktop",
+      "name": "Gamypad"
+    },
+    {
+      "file": "xfce4-mime-settings.desktop",
+      "name": "Default Applications"
+    },
+    {
+      "file": "kazam.desktop",
+      "name": "Kazam"
+    },
+    {
+      "file": "apport-gtk.desktop",
+      "name": "Report a problem..."
+    },
+    {
+      "file": "amulegui.desktop",
+      "name": "aMuleGUI"
+    },
+    {
+      "file": "xfce4-accessibility-settings.desktop",
+      "name": "Accessibility"
+    },
+    {
+      "file": "atril.desktop",
+      "name": "Atril Document Viewer"
+    },
+    {
+      "file": "gucharmap.desktop",
+      "name": "Character Map"
+    },
+    {
+      "file": "thunar.desktop",
+      "name": "Thunar File Manager"
+    },
+    {
+      "file": "dosbox.desktop",
+      "name": "DOSBox Emulator"
+    },
+    {
+      "file": "io.github.Hexchat.desktop",
+      "name": "HexChat"
+    },
+    {
+      "file": "xfce4-web-browser.desktop",
+      "name": "Web Browser"
+    },
+    {
+      "file": "gcr-prompter.desktop",
+      "name": "Access Prompt"
+    },
+    {
+      "file": "mkusb.desktop",
+      "name": "mkusb"
+    },
+    {
+      "file": "org.chocolate_doom.Strife.desktop",
+      "name": "Chocolate Strife"
+    },
+    {
+      "file": "dev.warp.Warp.desktop",
+      "name": "Warp"
+    },
+    {
+      "file": "hardinfo2.desktop",
+      "name": "Hardinfo2"
+    },
+    {
+      "file": "com.cloudflare.WarpTaskbar.desktop",
+      "name": "Cloudflare One Client"
+    },
+    {
+      "file": "engrampa.desktop",
+      "name": "Engrampa Archive Manager"
+    },
+    {
+      "file": "wheelmap-geo-handler.desktop",
+      "name": "wheelmap.org"
+    },
+    {
+      "file": "gdebi.desktop",
+      "name": "GDebi Package Installer"
+    },
+    {
+      "file": "anydesk.desktop",
+      "name": "AnyDesk"
+    },
+    {
+      "file": "thunar-volman-settings.desktop",
+      "name": "Removable Drives and Media"
+    },
+    {
+      "file": "winetricks.desktop",
+      "name": "Winetricks"
+    },
+    {
+      "file": "realvnc-vncserverui-user.desktop",
+      "name": "VNC Server"
+    },
+    {
+      "file": "gparted.desktop",
+      "name": "GParted"
+    },
+    {
+      "file": "org.kde.kdeconnect.nonplasma.desktop",
+      "name": "KDE Connect Indicator"
+    },
+    {
+      "file": "apturl.desktop",
+      "name": "AptURL"
+    },
+    {
+      "file": "org.torproject.torbrowser-launcher.desktop",
+      "name": "Tor Browser"
+    },
+    {
+      "file": "xfce-workspaces-settings.desktop",
+      "name": "Workspaces"
+    },
+    {
+      "file": "xfce4-screenshooter.desktop",
+      "name": "Screenshot"
+    },
+    {
+      "file": "com.google.Chrome.desktop",
+      "name": "Google Chrome"
+    },
+    {
+      "file": "org.bluesabre.Mugshot.desktop",
+      "name": "About Me"
+    },
+    {
+      "file": "nm-connection-editor.desktop",
+      "name": "Advanced Network Configuration"
+    },
+    {
+      "file": "thunar-settings.desktop",
+      "name": "Thunar Preferences"
+    },
+    {
+      "file": "systemsettings.desktop",
+      "name": "System Settings"
+    },
+    {
+      "file": "docker-desktop.desktop",
+      "name": "Docker Desktop"
+    },
+    {
+      "file": "org.kde.kdeconnect.daemon.desktop",
+      "name": "KDE Connect"
+    },
+    {
+      "file": "abiword.desktop",
+      "name": "AbiWord"
+    },
+    {
+      "file": "waydroid.market.desktop",
+      "name": "Waydroid Market"
+    },
+    {
+      "file": "xfce4-about.desktop",
+      "name": "About Xfce"
+    },
+    {
+      "file": "mednaffe.desktop",
+      "name": "Mednaffe"
+    },
+    {
+      "file": "xfburn.desktop",
+      "name": "Xfburn"
+    },
+    {
+      "file": "xfce4-dict.desktop",
+      "name": "Dictionary"
+    },
+    {
+      "file": "element-desktop.desktop",
+      "name": "Element"
+    },
+    {
+      "file": "libreoffice-impress.desktop",
+      "name": "LibreOffice Impress"
+    },
+    {
+      "file": "org.kde.kdeconnect.sms.desktop",
+      "name": "KDE Connect SMS"
+    },
+    {
+      "file": "software-properties-drivers.desktop",
+      "name": "Additional Drivers"
+    },
+    {
+      "file": "vim.desktop",
+      "name": "Vim"
+    },
+    {
+      "file": "kdesystemsettings.desktop",
+      "name": "KDE System Settings"
+    },
+    {
+      "file": "xfce4-run.desktop",
+      "name": "Run Program..."
+    },
+    {
+      "file": "alc.desktop",
+      "name": "aLinkCreator"
+    },
+    {
+      "file": "org.gnome.seahorse.Application.desktop",
+      "name": "Passwords and Keys"
+    },
+    {
+      "file": "rustdesk.desktop",
+      "name": "RustDesk"
+    },
+    {
+      "file": "weylus.desktop",
+      "name": "Weylus"
+    },
+    {
+      "file": "mate-calc.desktop",
+      "name": "MATE Calculator"
+    },
+    {
+      "file": "calibre-ebook-viewer.desktop",
+      "name": "E-book viewer"
+    },
+    {
+      "file": "Open Video Downloader.desktop",
+      "name": "Open Video Downloader"
+    },
+    {
+      "file": "hplj1020.desktop",
+      "name": "Reactivate HP LaserJet 1018/1020 after reloading paper"
+    },
+    {
+      "file": "kcm_cddb.desktop",
+      "name": "CDDB Retrieval"
+    },
+    {
+      "file": "org.xfce.mousepad-settings.desktop",
+      "name": "Text Editor Settings"
+    },
+    {
+      "file": "panel-desktop-handler.desktop",
+      "name": "Create Launcher on the panel"
+    },
+    {
+      "file": "libreoffice-calc.desktop",
+      "name": "LibreOffice Calc"
+    },
+    {
+      "file": "timeshift-gtk.desktop",
+      "name": "Timeshift"
+    },
+    {
+      "file": "onboard.desktop",
+      "name": "Onboard"
+    },
+    {
+      "file": "display-im7.q16.desktop",
+      "name": "ImageMagick (color depth=q16)"
+    },
+    {
+      "file": "ktelnetservice6.desktop",
+      "name": "KTelnetService"
+    },
+    {
+      "file": "simple-scan.desktop",
+      "name": "Document Scanner"
+    },
+    {
+      "file": "htop.desktop",
+      "name": "Htop"
+    },
+    {
+      "file": "debian-uxterm.desktop",
+      "name": "UXTerm"
+    },
+    {
+      "file": "org.kde.keditbookmarks.desktop",
+      "name": "Bookmark Editor"
+    },
+    {
+      "file": "timidity.desktop",
+      "name": "TiMidity++ MIDI sequencer"
+    },
+    {
+      "file": "org.kde.sweeper.desktop",
+      "name": "Sweeper"
+    },
+    {
+      "file": "org.gnome.Zenity.desktop",
+      "name": "Zenity"
+    },
+    {
+      "file": "gnome-language-selector.desktop",
+      "name": "Language Support"
+    },
+    {
+      "file": "system-config-printer.desktop",
+      "name": "Printers"
+    },
+    {
+      "file": "signal-desktop.desktop",
+      "name": "Signal"
+    },
+    {
+      "file": "deemix-gui.desktop",
+      "name": "deemix-gui"
+    },
+    {
+      "file": "midori-ng.desktop",
+      "name": "Midori Next Generation"
+    },
+    {
+      "file": "org.xfce.PanelProfiles.desktop",
+      "name": "Panel Profiles"
+    },
+    {
+      "file": "fortune.desktop",
+      "name": "Fortune"
+    },
+    {
+      "file": "org.xfce.Catfish.desktop",
+      "name": "Catfish File Search"
+    },
+    {
+      "file": "xfce-mouse-settings.desktop",
+      "name": "Mouse and Touchpad"
+    },
+    {
+      "file": "python3.14.desktop",
+      "name": "Python (v3.14)"
+    },
+    {
+      "file": "org.freedesktop.IBus.Panel.Wayland.Gtk3.desktop",
+      "name": "IBus Wayland"
+    },
+    {
+      "file": "calibre-gui.desktop",
+      "name": "calibre"
+    },
+    {
+      "file": "WebHTTrack-Websites.desktop",
+      "name": "Browse Mirrored Websites"
+    },
+    {
+      "file": "xfce4-clipman.desktop",
+      "name": "Clipboard Manager"
+    },
+    {
+      "file": "realvnc-vncserver-service.desktop",
+      "name": "VNC Server"
+    },
+    {
+      "file": "calibre-lrfviewer.desktop",
+      "name": "LRF viewer"
+    },
+    {
+      "file": "thunderbird.desktop",
+      "name": "Thunderbird Mail"
+    },
+    {
+      "file": "org.gnome.Evince.desktop",
+      "name": "Evince"
+    },
+    {
+      "file": "org.freedesktop.IBus.Panel.Extension.Gtk3.desktop",
+      "name": "Emoji Choice"
+    },
+    {
+      "file": "libreoffice-xsltfilter.desktop",
+      "name": "LibreOffice XSLT based filters"
+    },
+    {
+      "file": "org.gnupg.pinentry-qt.desktop",
+      "name": "Pinentry"
+    },
+    {
+      "file": "org.drdteam.Doomseeker.desktop",
+      "name": "Doomseeker"
+    },
+    {
+      "file": "docker-desktop-uri-handler.desktop",
+      "name": "Docker Desktop URI handler"
+    },
+    {
+      "file": "xfce4-notifyd-config.desktop",
+      "name": "Notifications"
+    },
+    {
+      "file": "xpdf.desktop",
+      "name": "xpdf"
+    },
+    {
+      "file": "com.obsproject.Studio.desktop",
+      "name": "OBS Studio"
+    },
+    {
+      "file": "amule.desktop",
+      "name": "aMule"
+    },
+    {
+      "file": "gnome-disk-image-writer.desktop",
+      "name": "Disk Image Writer"
+    },
+    {
+      "file": "xfce4-mail-reader.desktop",
+      "name": "Mail Reader"
+    },
+    {
+      "file": "openarena.desktop",
+      "name": "OpenArena"
+    },
+    {
+      "file": "libreoffice-writer.desktop",
+      "name": "LibreOffice Writer"
+    },
+    {
+      "file": "org.kde.k3b.desktop",
+      "name": "K3b"
+    },
+    {
+      "file": "xfce-wmtweaks-settings.desktop",
+      "name": "Window Manager Tweaks"
+    },
+    {
+      "file": "xfce4-terminal-emulator.desktop",
+      "name": "Terminal Emulator"
+    },
+    {
+      "file": "libreoffice-math.desktop",
+      "name": "LibreOffice Math"
+    },
+    {
+      "file": "org.kde.kdeconnect.app.desktop",
+      "name": "KDE Connect"
+    },
+    {
+      "file": "org.wireshark.Wireshark.desktop",
+      "name": "Wireshark"
+    },
+    {
+      "file": "xfce-wm-settings.desktop",
+      "name": "Window Manager"
+    },
+    {
+      "file": "openjdk-25-java.desktop",
+      "name": "OpenJDK Java 25 Runtime"
+    },
+    {
+      "file": "debian-xterm.desktop",
+      "name": "XTerm"
+    },
+    {
+      "file": "io.github.freedoom.Phase1.desktop",
+      "name": "Freedoom 1"
+    },
+    {
+      "file": "pokemmo-installer.desktop",
+      "name": "PokeMMO Installer"
+    },
+    {
+      "file": "xfce4-power-manager-settings.desktop",
+      "name": "Power Manager"
+    },
+    {
+      "file": "org.gnome.Evince-previewer.desktop",
+      "name": "Print Preview"
+    },
+    {
+      "file": "org.gnome.Rhythmbox3.desktop",
+      "name": "Rhythmbox"
+    },
+    {
+      "file": "configuradorfnmt.desktop",
+      "name": "Configurador FNMT"
+    },
+    {
+      "file": "org.kde.kded6.desktop",
+      "name": "KDED"
+    },
+    {
+      "file": "com.microsoft.Edge.desktop",
+      "name": "Microsoft Edge"
+    },
+    {
+      "file": "filezilla.desktop",
+      "name": "FileZilla"
+    },
+    {
+      "file": "org.gnome.DiskUtility.desktop",
+      "name": "Disks"
+    },
+    {
+      "file": "org.kde.ksecretd.desktop",
+      "name": "KDE Wallet Service"
+    },
+    {
+      "file": "libreoffice-startcenter.desktop",
+      "name": "LibreOffice"
+    },
+    {
+      "file": "xdg-desktop-portal-gtk.desktop",
+      "name": "Portal"
+    },
+    {
+      "file": "xfce4-screensaver-preferences.desktop",
+      "name": "Xfce Screensaver"
+    },
+    {
+      "file": "org.gnumeric.gnumeric.desktop",
+      "name": "Gnumeric"
+    },
+    {
+      "file": "gigolo.desktop",
+      "name": "Gigolo"
+    },
+    {
+      "file": "software-properties-livepatch.desktop",
+      "name": "Livepatch"
+    },
+    {
+      "file": "org.chocolate_doom.Setup.desktop",
+      "name": "Chocolate Setup"
+    },
+    {
+      "file": "xfce4-terminal.desktop",
+      "name": "Xfce Terminal"
+    },
+    {
+      "file": "users.desktop",
+      "name": "Users and Groups"
+    },
+    {
+      "file": "teamvieweruri.desktop",
+      "name": "TeamViewer"
+    },
+    {
+      "file": "vlc-plugin-bittorrent.desktop",
+      "name": "VLC media player (bittorrent)"
+    },
+    {
+      "file": "gcr-viewer.desktop",
+      "name": "View file"
+    },
+    {
+      "file": "guidus.desktop",
+      "name": "guidus"
+    },
+    {
+      "file": "texdoctk.desktop",
+      "name": "TeXdoctk"
+    },
+    {
+      "file": "shares.desktop",
+      "name": "Shared Folders"
+    },
+    {
+      "file": "mupen64plus-qt.desktop",
+      "name": "Mupen64Plus-Qt"
+    },
+    {
+      "file": "google-chrome.desktop",
+      "name": "Google Chrome"
+    }
+  ],
+  "brewLeaves": [
+    "aider",
+    "clamz",
+    "gamdl",
+    "game-music-emu",
+    "hello",
+    "ikea-availability-checker",
+    "ketch",
+    "linecast",
+    "lux",
+    "psutils",
+    "scdl",
+    "starksv/msdl/msdl-cli",
+    "streamrip",
+    "theharvester"
+  ],
+  "pipx": [
+    "calcure",
+    "ddgs",
+    "gallery-dl",
+    "internetarchive",
+    "onionsearch",
+    "pdf2docx",
+    "sherlock-project",
+    "spotdl",
+    "svtplay-dl",
+    "twitch-dl",
+    "visidata",
+    "youtube-dl",
+    "yt-dlp"
+  ],
+  "opt": [
+    "Element",
+    "Signal",
+    "Z-Library",
+    "brave.com",
+    "containerd",
+    "deemix-gui",
+    "docker-desktop",
+    "droidcam-icon.png",
+    "droidcam-obs-client",
+    "droidcam-uninstall",
+    "gamypad",
+    "genymobile",
+    "google",
+    "gzdoom",
+    "microsoft",
+    "midori",
+    "pt",
+    "samsung",
+    "smfp-common",
+    "spotiflyer",
+    "teamviewer",
+    "vagrant",
+    "warpdotdev",
+    "windscribe",
+    "wine-devel",
+    "zoom"
+  ],
+  "localBin": [
+    "afm2tfm",
+    "agy",
+    "allcm",
+    "allec",
+    "allneeded",
+    "bibtex",
+    "calcure",
+    "claude",
+    "csv2ods",
+    "ct2-fairseq-converter",
+    "ct2-marian-converter",
+    "ct2-openai-gpt2-converter",
+    "ct2-opennmt-py-converter",
+    "ct2-opennmt-tf-converter",
+    "ct2-opus-mt-converter",
+    "ct2-transformers-converter",
+    "ddgs",
+    "dosbox-x",
+    "dotenv",
+    "dvi2fax",
+    "dvilualatex",
+    "dviluatex",
+    "dvipdfm",
+    "dvipdfmx",
+    "dvipdft",
+    "dvips",
+    "dvired",
+    "e2pall",
+    "ebb",
+    "epstopdf",
+    "etex",
+    "extractbb",
+    "f2py",
+    "fmtutil",
+    "fmtutil-sys",
+    "fmtutil-user",
+    "gallery-dl",
+    "gftodvi",
+    "gftopk",
+    "gftype",
+    "goose",
+    "hf",
+    "httpx2",
+    "ia",
+    "idna",
+    "inimf",
+    "initex",
+    "kpseaccess",
+    "kpsepath",
+    "kpsereadlink",
+    "kpsestat",
+    "kpsetool",
+    "kpsewhere",
+    "kpsewhich",
+    "kpsexpand",
+    "latex",
+    "latexmk",
+    "luahbtex",
+    "lualatex",
+    "luaotfload-tool",
+    "luatex",
+    "mailodf",
+    "mf",
+    "mf-nowin",
+    "mft",
+    "mkocp",
+    "mkofm",
+    "mktexfmt",
+    "mktexlsr",
+    "mktexmf",
+    "mktexpk",
+    "mktextfm",
+    "numpy-config",
+    "odf2mht",
+    "odf2xhtml",
+    "odf2xml",
+    "odfimgimport",
+    "odflint",
+    "odfmeta",
+    "odfoutline",
+    "odfuserfield",
+    "onionsearch",
+    "onnxruntime_test",
+    "packer",
+    "pdf2docx",
+    "pdfetex",
+    "pdflatex",
+    "pdftex",
+    "pktogf",
+    "pktype",
+    "ps2frag",
+    "pslatex",
+    "pyav",
+    "pyrsa-decrypt",
+    "pyrsa-encrypt",
+    "pyrsa-keygen",
+    "pyrsa-priv2pub",
+    "pyrsa-sign",
+    "pyrsa-verify",
+    "repstopdf",
+    "rungs",
+    "sherlock",
+    "simpdftex",
+    "spotdl",
+    "svtplay-dl",
+    "teckit_compile",
+    "tex",
+    "texconfig",
+    "texconfig-dialog",
+    "texconfig-sys",
+    "texhash",
+    "texlinks",
+    "texlua",
+    "texluac",
+    "tiny-agents",
+    "tlmgr",
+    "twitch-dl",
+    "updmap",
+    "updmap-sys",
+    "updmap-user",
+    "vd",
+    "vd2to3.vdx",
+    "vdx",
+    "visidata",
+    "xdvipdfmx",
+    "xelatex",
+    "xelatex-unsafe",
+    "xetex",
+    "xetex-unsafe",
+    "xml2odf",
+    "youtube-dl",
+    "youtube_transcript_api",
+    "yt-dlp"
+  ]
+}

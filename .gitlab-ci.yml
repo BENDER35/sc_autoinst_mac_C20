@@ -1,0 +1,60 @@
+stages:
+  - validate
+  - mirror
+
+variables:
+  GIT_DEPTH: "0"
+
+validate-catalog:
+  stage: validate
+  image: node:20-alpine
+  script:
+    - apk add --no-cache jq python3
+    - jq -e '.schemaVersion == 1 and (.apps | length > 0)' app-catalog.json
+    - jq -e '([.apps[].id] | length) == ([.apps[].id] | unique | length)' app-catalog.json
+    - jq -e 'all(.apps[]; has("id") and has("action") and has("sizeMB"))' app-catalog.json
+    - test -f autoinstall_macos.sh
+    - test -f inventory-linux.json
+    - test -f docs/MIRROR.md
+    - sh -n autoinstall_macos.sh || bash -n autoinstall_macos.sh || true
+
+mirror-to-github:
+  stage: mirror
+  image: alpine:3.20
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "push"'
+    - if: '$CI_PIPELINE_SOURCE == "web"'
+  variables:
+    GIT_STRATEGY: fetch
+  before_script:
+    - apk add --no-cache git
+    - git config --global user.name mirror-bot
+    - git config --global user.email mirror-bot@users.noreply.gitlab.com
+  script:
+    - |
+      MSG="$(git log -1 --pretty=%B)"
+      echo "$MSG"
+      if printf '%s' "$MSG" | grep -q '\[skip mirror\]'; then
+        echo "Commit de mirror: no se reenvía."
+        exit 0
+      fi
+    - |
+      if [ -z "$GH_TOKEN" ]; then
+        echo "Falta la variable GH_TOKEN" >&2
+        exit 1
+      fi
+      git remote add github "https://x-access-token:${GH_TOKEN}@github.com/BENDER35/sc_autoinst_mac_C20.git"
+    - |
+      git fetch github main || true
+      LOCAL="$(git rev-parse HEAD)"
+      REMOTE="$(git rev-parse FETCH_HEAD 2>/dev/null || true)"
+      if [ -n "$REMOTE" ] && [ "$LOCAL" != "$REMOTE" ]; then
+        git merge --no-edit -m "chore: sync from GitHub [skip mirror]" FETCH_HEAD \
+          || { echo "Conflicto al fusionar GitHub -> GitLab" >&2; exit 1; }
+      fi
+      if ! git log -1 --pretty=%B | grep -q '\[skip mirror\]'; then
+        git commit --allow-empty -m "chore: mirror from GitLab [skip mirror]"
+      fi
+      git push github HEAD:main
+      git push origin HEAD:main
+      echo "Sincronizado GitLab -> GitHub: $(git rev-parse HEAD)"

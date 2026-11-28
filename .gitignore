@@ -1,0 +1,12 @@
+# Informes generados por el script
+informe*.json
+informe*.log
+informe*.tsv
+*.log
+
+# Restos de Python
+__pycache__/
+*.pyc
+
+# ZIP de release (se genera, no se versiona)
+*.zip
