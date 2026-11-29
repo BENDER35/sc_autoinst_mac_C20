@@ -1,0 +1,66 @@
+# Didactic guide: Autoinstalador de aplicaciones (Linux → macOS)
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Goal
+
+Learn how to use `autoinstall_macos.sh` step by step, understand each option and verify the result.
+
+## Before you start
+
+Instalador automático para macOS (Apple Silicon e Intel) que reproduce, con equivalentes nativos, el software instalado en un equipo Ubuntu 26.04.1 LTS. Antes de instalar, inspecciona el volumen, calcula cuántos GB caben y descarta lo que no cabe o no existe para macOS.
+
+## Step 1. Prepare the environment
+
+```bash
+git clone https://github.com/BENDER35/sc_autoinst_mac_C20.git
+cd sc_autoinst_mac_C20
+chmod +x autoinstall_macos.sh
+```
+
+## Step 2. Test safely
+
+Run the help or dry-run mode first (if available) and read the output:
+
+```bash
+./autoinstall_macos.sh --help
+```
+
+## Step 3. Run a real case
+
+```bash
+./autoinstall_macos.sh --list
+./autoinstall_macos.sh --dry-run
+./autoinstall_macos.sh --yes --report informe
+./autoinstall_macos.sh --category Navegacion,Multimedia --dry-run
+./autoinstall_macos.sh --include-optional --dry-run
+- `action`: `install` (se instala), `native` (macOS ya lo incluye), `manual`
+```
+
+## Step 4. Verify
+
+- Check the generated files and terminal output.
+- Run `git status` to confirm no unexpected changes.
+- If something fails, rerun with `--help` and review the requirements.
+
+## Exercises
+
+1. Run the script with each main option and note the differences.
+2. Change one parameter and explain how the result changes.
+3. Restore the initial state with `git checkout -- .`.
+
+## Troubleshooting
+
+| Symptom | Action |
+|---|---|
+| `Permission denied` | `chmod +x autoinstall_macos.sh` |
+| Missing Python module | `python3 -m pip install <module>` |
+| Mirror not syncing | Check `GITLAB_TOKEN` / `GH_TOKEN` secrets |
+
+## Glossary
+
+- **script**: file with instructions to automate a task.
+- **mirror**: identical copy of the repository on another platform.
+- **dry-run**: simulation that changes nothing.
+
+For more context: Instalador automático para macOS (Apple Silicon e Intel) que reproduce, con equivalentes nativos, el software instalado en un equipo Ubuntu 26.04.1 LTS. Antes de instalar, inspecciona el volumen, calcula cuántos GB caben y descarta lo que no cabe o no existe para macOS..

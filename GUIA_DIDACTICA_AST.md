@@ -1,0 +1,66 @@
+# Guía didáctica: Autoinstalador de aplicaciones (Linux → macOS)
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Oxetivu
+
+Aprender a usar `autoinstall_macos.sh` pasu a pasu, entender cada opción y comprobar el resultáu.
+
+## Antes d’empezar
+
+Instalador automáticu pa macOS (Apple Silicon e Intel) que reproduce, con equivalentes nativos, l’ software instalado en un equipo Ubuntu 26.04.1 LTS. Antes de instalar, inspecciona l’ volumen, calcula cuántos GB caben y descarta lo que non cabe o non existe pa macOS.
+
+## Pasu 1. Preparar l’entornu
+
+```bash
+git clone https://github.com/BENDER35/sc_autoinst_mac_C20.git
+cd sc_autoinst_mac_C20
+chmod +x autoinstall_macos.sh
+```
+
+## Pasu 2. Probar de forma segura
+
+Executa primero l’ayuda o’l modo simulación (si esiste) y llee la salida:
+
+```bash
+./autoinstall_macos.sh --help
+```
+
+## Pasu 3. Executar un casu real
+
+```bash
+./autoinstall_macos.sh --list
+./autoinstall_macos.sh --dry-run
+./autoinstall_macos.sh --yes --report informe
+./autoinstall_macos.sh --category Navegacion,Multimedia --dry-run
+./autoinstall_macos.sh --include-optional --dry-run
+- `action`: `install` (se instala), `native` (macOS ya lo incluye), `manual`
+```
+
+## Pasu 4. Comprobar
+
+- Mira los ficheros xeneraos y la salida de terminal.
+- Usa `git status` pa confirmar que nun hai cambeos inesperaos.
+- Si da fallu, vuelve executar con `--help` y revisa los requisitos.
+
+## Exercicios
+
+1. Executa el script con cada opción principal y anota les diferencies.
+2. Cambia un parámetru y esplica cómo cambia’l resultáu.
+3. Restaura l’estáu inicial con `git checkout -- .`.
+
+## Problemes habituales
+
+| Síntoma | Aición |
+|---|---|
+| `Permission denied` | `chmod +x autoinstall_macos.sh` |
+| Falta un módulu de Python | `python3 -m pip install <módulu>` |
+| L’espeyu nun sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosariu
+
+- **script**: ficheru con instrucciones pa automatizar una xera.
+- **espeyu**: copia idéntica del repositoriu n’otra plataforma.
+- **dry-run**: simulación que nun cambia nada.
+
+Pa más contestu: Instalador automático para macOS (Apple Silicon e Intel) que reproduce, con equivalentes nativos, el software instalado en un equipo Ubuntu 26.04.1 LTS. Antes de instalar, inspecciona el volumen, calcula cuántos GB caben y descarta lo que no cabe o no existe para macOS..

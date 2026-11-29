@@ -1,0 +1,57 @@
+# Autoinstalador de aplicaciones (Linux → macOS)
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+Instalador automático para macOS (Apple Silicon e Intel) que reproduce, con equivalentes nativos, el software instalado en un equipo Ubuntu 26.04.1 LTS. Antes de instalar, inspecciona el volumen, calcula cuántos GB caben y descarta lo que no cabe o no existe para macOS.
+
+## Main files
+
+- `autoinstall_macos.sh`
+- `tools/build_catalog.py`
+- `tools/inventory_linux.sh`
+- `tools/verify_catalog.py`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/sc_autoinst_mac_C20.git
+cd sc_autoinst_mac_C20
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+./autoinstall_macos.sh --list
+./autoinstall_macos.sh --dry-run
+./autoinstall_macos.sh --yes --report informe
+./autoinstall_macos.sh --category Navegacion,Multimedia --dry-run
+./autoinstall_macos.sh --include-optional --dry-run
+- `action`: `install` (se instala), `native` (macOS ya lo incluye), `manual`
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/sc_autoinst_mac_C20`
+- GitLab: `BENDER_5000/sc_autoinst_mac_C20`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.
