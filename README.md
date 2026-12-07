@@ -1,4 +1,9 @@
-# Autoinstalador de aplicaciones (Linux → macOS)
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_autoinst_mac_C20
+- GitLab: https://gitlab.com/BENDER_5000/sc_autoinst_mac_C20
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 Instalador automático para **macOS (Apple Silicon e Intel)** que reproduce, con
 equivalentes nativos, el software instalado en un equipo Ubuntu 26.04.1 LTS.
