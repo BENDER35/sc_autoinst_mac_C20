@@ -2,74 +2,35 @@ name: Mirror GitHub -> GitLab
 
 on:
   push:
-    branches: [main]
+    branches: ['**']
+    tags: ['**']
+  schedule:
+    - cron: '23 */6 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: write
-
 concurrency:
-  group: mirror-github-gitlab
+  group: mirror-to-gitlab-${{ github.repository }}
   cancel-in-progress: false
+
+permissions:
+  contents: read
 
 jobs:
   mirror:
+    name: GitHub -> GitLab (sin force)
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout (historial completo)
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-
-      - name: Configurar identidad
-        run: |
-          git config user.name mirror-bot
-          git config user.email mirror-bot@users.noreply.github.com
-
-      - name: Evitar bucles de sincronización
-        id: guard
-        run: |
-          MSG="$(git log -1 --pretty=%B)"
-          echo "$MSG"
-          # Solo se ignoran los marcadores creados por ESTE workflow. Los
-          # commits `sync from GitHub` creados por GitLab CI sí se reenvían
-          # para dejar ambos repositorios con el mismo hash.
-          if printf '%s' "$MSG" | grep -qE 'chore: (mirror from GitHub|sync from GitLab) \[skip mirror\]'; then
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            echo "Commit de mirror de GitHub: no se reenvía."
-          else
-            echo "skip=false" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Clave de despliegue para GitLab
-        if: steps.guard.outputs.skip != 'true'
+      - name: Empujar ramas y etiquetas a GitLab
         env:
-          GL_DEPLOY_KEY: ${{ secrets.GL_DEPLOY_KEY }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          GITLAB_MIRROR_TOKEN: ${{ secrets.GITLAB_MIRROR_TOKEN }}
+          GL_TOKEN: ${{ secrets.GL_TOKEN }}
         run: |
-          test -n "$GL_DEPLOY_KEY" || { echo "Falta el secreto GL_DEPLOY_KEY" >&2; exit 1; }
-          mkdir -p ~/.ssh
-          printf '%s\n' "$GL_DEPLOY_KEY" > ~/.ssh/id_ed25519
-          chmod 600 ~/.ssh/id_ed25519
-          ssh-keyscan -H gitlab.com >> ~/.ssh/known_hosts
-
-      - name: Sincronizar con GitLab
-        if: steps.guard.outputs.skip != 'true'
-        run: |
-          git remote add gitlab git@gitlab.com:BENDER_5000/sc_autoinst_mac_C20.git
-          git fetch gitlab main || true
-
-          LOCAL="$(git rev-parse HEAD)"
-          REMOTE="$(git rev-parse FETCH_HEAD 2>/dev/null || true)"
-
-          if [ -n "$REMOTE" ] && [ "$LOCAL" != "$REMOTE" ]; then
-            git merge --no-edit -m "chore: sync from GitLab [skip mirror]" FETCH_HEAD \
-              || { echo "Conflicto al fusionar GitLab -> GitHub" >&2; exit 1; }
+          if [ -z "${GITLAB_TOKEN:-}${GITLAB_MIRROR_TOKEN:-}${GL_TOKEN:-}" ]; then
+            echo "::warning::Falta GITLAB_TOKEN/GITLAB_MIRROR_TOKEN en Secrets: espejo omitido (configuralo, ver PLATAFORMAS.md)"
+            exit 0
           fi
-
-          if ! git log -1 --pretty=%B | grep -qE 'chore: (mirror from GitHub|sync from GitLab) \[skip mirror\]'; then
-            git commit --allow-empty -m "chore: mirror from GitHub [skip mirror]"
-          fi
-
-          git push gitlab HEAD:main
-          git push origin HEAD:main
-          echo "Sincronizado GitHub -> GitLab: $(git rev-parse HEAD)"
+          bash scripts/mirror.sh --to gitlab
